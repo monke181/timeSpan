@@ -1,0 +1,554 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		DC14D9F32EEF25E600E8ADE3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC14D9D92EEF25E500E8ADE3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC14D9E02EEF25E500E8ADE3;
+			remoteInfo = TimeSpan;
+		};
+		DC14D9FD2EEF25E600E8ADE3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = DC14D9D92EEF25E500E8ADE3 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DC14D9E02EEF25E500E8ADE3;
+			remoteInfo = TimeSpan;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		DC14D9E12EEF25E500E8ADE3 /* TimeSpan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TimeSpan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC14D9F22EEF25E600E8ADE3 /* TimeSpanTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TimeSpanTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DC14D9FC2EEF25E600E8ADE3 /* TimeSpanUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TimeSpanUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		DC14D9E32EEF25E500E8ADE3 /* TimeSpan */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TimeSpan;
+			sourceTree = "<group>";
+		};
+		DC14D9F52EEF25E600E8ADE3 /* TimeSpanTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TimeSpanTests;
+			sourceTree = "<group>";
+		};
+		DC14D9FF2EEF25E600E8ADE3 /* TimeSpanUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TimeSpanUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		DC14D9DE2EEF25E500E8ADE3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC14D9EF2EEF25E600E8ADE3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC14D9F92EEF25E600E8ADE3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		DC14D9D82EEF25E400E8ADE3 = {
+			isa = PBXGroup;
+			children = (
+				DC14D9E32EEF25E500E8ADE3 /* TimeSpan */,
+				DC14D9F52EEF25E600E8ADE3 /* TimeSpanTests */,
+				DC14D9FF2EEF25E600E8ADE3 /* TimeSpanUITests */,
+				DC14D9E22EEF25E500E8ADE3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DC14D9E22EEF25E500E8ADE3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				DC14D9E12EEF25E500E8ADE3 /* TimeSpan.app */,
+				DC14D9F22EEF25E600E8ADE3 /* TimeSpanTests.xctest */,
+				DC14D9FC2EEF25E600E8ADE3 /* TimeSpanUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DC14D9E02EEF25E500E8ADE3 /* TimeSpan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC14DA062EEF25E600E8ADE3 /* Build configuration list for PBXNativeTarget "TimeSpan" */;
+			buildPhases = (
+				DC14D9DD2EEF25E500E8ADE3 /* Sources */,
+				DC14D9DE2EEF25E500E8ADE3 /* Frameworks */,
+				DC14D9DF2EEF25E500E8ADE3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				DC14D9E32EEF25E500E8ADE3 /* TimeSpan */,
+			);
+			name = TimeSpan;
+			packageProductDependencies = (
+			);
+			productName = TimeSpan;
+			productReference = DC14D9E12EEF25E500E8ADE3 /* TimeSpan.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DC14D9F12EEF25E600E8ADE3 /* TimeSpanTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC14DA092EEF25E600E8ADE3 /* Build configuration list for PBXNativeTarget "TimeSpanTests" */;
+			buildPhases = (
+				DC14D9EE2EEF25E600E8ADE3 /* Sources */,
+				DC14D9EF2EEF25E600E8ADE3 /* Frameworks */,
+				DC14D9F02EEF25E600E8ADE3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC14D9F42EEF25E600E8ADE3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DC14D9F52EEF25E600E8ADE3 /* TimeSpanTests */,
+			);
+			name = TimeSpanTests;
+			packageProductDependencies = (
+			);
+			productName = TimeSpanTests;
+			productReference = DC14D9F22EEF25E600E8ADE3 /* TimeSpanTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DC14D9FB2EEF25E600E8ADE3 /* TimeSpanUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DC14DA0C2EEF25E600E8ADE3 /* Build configuration list for PBXNativeTarget "TimeSpanUITests" */;
+			buildPhases = (
+				DC14D9F82EEF25E600E8ADE3 /* Sources */,
+				DC14D9F92EEF25E600E8ADE3 /* Frameworks */,
+				DC14D9FA2EEF25E600E8ADE3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DC14D9FE2EEF25E600E8ADE3 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DC14D9FF2EEF25E600E8ADE3 /* TimeSpanUITests */,
+			);
+			name = TimeSpanUITests;
+			packageProductDependencies = (
+			);
+			productName = TimeSpanUITests;
+			productReference = DC14D9FC2EEF25E600E8ADE3 /* TimeSpanUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC14D9D92EEF25E500E8ADE3 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					DC14D9E02EEF25E500E8ADE3 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					DC14D9F12EEF25E600E8ADE3 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = DC14D9E02EEF25E500E8ADE3;
+					};
+					DC14D9FB2EEF25E600E8ADE3 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = DC14D9E02EEF25E500E8ADE3;
+					};
+				};
+			};
+			buildConfigurationList = DC14D9DC2EEF25E500E8ADE3 /* Build configuration list for PBXProject "TimeSpan" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = DC14D9D82EEF25E400E8ADE3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DC14D9E22EEF25E500E8ADE3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DC14D9E02EEF25E500E8ADE3 /* TimeSpan */,
+				DC14D9F12EEF25E600E8ADE3 /* TimeSpanTests */,
+				DC14D9FB2EEF25E600E8ADE3 /* TimeSpanUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DC14D9DF2EEF25E500E8ADE3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC14D9F02EEF25E600E8ADE3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC14D9FA2EEF25E600E8ADE3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		DC14D9DD2EEF25E500E8ADE3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC14D9EE2EEF25E600E8ADE3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DC14D9F82EEF25E600E8ADE3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DC14D9F42EEF25E600E8ADE3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC14D9E02EEF25E500E8ADE3 /* TimeSpan */;
+			targetProxy = DC14D9F32EEF25E600E8ADE3 /* PBXContainerItemProxy */;
+		};
+		DC14D9FE2EEF25E600E8ADE3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = DC14D9E02EEF25E500E8ADE3 /* TimeSpan */;
+			targetProxy = DC14D9FD2EEF25E600E8ADE3 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DC14DA042EEF25E600E8ADE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DC14DA052EEF25E600E8ADE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		DC14DA072EEF25E600E8ADE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TimeSpan/TimeSpan.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TimeSpan/Preview Content\"";
+				DEVELOPMENT_TEAM = HKA27F7MPZ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = monke181.TimeSpan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DC14DA082EEF25E600E8ADE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TimeSpan/TimeSpan.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"TimeSpan/Preview Content\"";
+				DEVELOPMENT_TEAM = HKA27F7MPZ;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = monke181.TimeSpan;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		DC14DA0A2EEF25E600E8ADE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HKA27F7MPZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = monke181.TimeSpanTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TimeSpan.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TimeSpan";
+			};
+			name = Debug;
+		};
+		DC14DA0B2EEF25E600E8ADE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HKA27F7MPZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = monke181.TimeSpanTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TimeSpan.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TimeSpan";
+			};
+			name = Release;
+		};
+		DC14DA0D2EEF25E600E8ADE3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HKA27F7MPZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = monke181.TimeSpanUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = TimeSpan;
+			};
+			name = Debug;
+		};
+		DC14DA0E2EEF25E600E8ADE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = HKA27F7MPZ;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = monke181.TimeSpanUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = TimeSpan;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DC14D9DC2EEF25E500E8ADE3 /* Build configuration list for PBXProject "TimeSpan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC14DA042EEF25E600E8ADE3 /* Debug */,
+				DC14DA052EEF25E600E8ADE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC14DA062EEF25E600E8ADE3 /* Build configuration list for PBXNativeTarget "TimeSpan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC14DA072EEF25E600E8ADE3 /* Debug */,
+				DC14DA082EEF25E600E8ADE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC14DA092EEF25E600E8ADE3 /* Build configuration list for PBXNativeTarget "TimeSpanTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC14DA0A2EEF25E600E8ADE3 /* Debug */,
+				DC14DA0B2EEF25E600E8ADE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DC14DA0C2EEF25E600E8ADE3 /* Build configuration list for PBXNativeTarget "TimeSpanUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC14DA0D2EEF25E600E8ADE3 /* Debug */,
+				DC14DA0E2EEF25E600E8ADE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DC14D9D92EEF25E500E8ADE3 /* Project object */;
+}
