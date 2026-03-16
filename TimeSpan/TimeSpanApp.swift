@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct TimespanApp: App {
+struct TimeSpanApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) var appDelegate
     
     var body: some Scene {

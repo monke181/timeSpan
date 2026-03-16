@@ -118,8 +118,7 @@ class StopwatchViewModel: ObservableObject {
     
     private func updateDailyTasks() {
         let calendar = Calendar.current
-        let today = calendar.startOfDay(for: Date())
-        
+
         // Filter today's sessions
         let todaySessions = sessions.filter { session in
             calendar.isDateInToday(session.timestamp)
