@@ -2,7 +2,7 @@
 
 A minimal, always-on-top stopwatch for macOS to track time spent on tasks throughout your day.
 
-<img width="283" height="329" alt="TimeSpan screenshot" src="https://github.com/user-attachments/assets/73307d72-18a4-46e0-8806-60a4ae56d379" />
+
 
 ## Features
 
